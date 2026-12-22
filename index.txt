@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مسلم برو | Muslim Pro</title>
+<meta name="description" content="تطبيق أندرويد لمواقيت الصلاة والأذكار والملاحظات والقوائم والمنبهات">
+<style>*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.8;color:#1d2a33;background:#f5f8fb}
+header{background:#1C7ED6;color:#fff;padding:40px 20px 56px;text-align:center;border-radius:0 0 28px 28px}header h1{margin:0;font-size:2rem}header p{margin:8px auto 0;max-width:36rem}
+main{max-width:46rem;margin:-28px auto 0;padding:0 16px 40px}section{background:#fff;border:1px solid #d5e3ef;border-radius:16px;padding:20px 24px;margin-bottom:18px}
+h2{color:#1462a8;font-size:1.35rem;margin:0 0 8px}h3{font-size:1.05rem;margin:18px 0 4px}p{margin:6px 0}ul{margin:6px 0;padding-inline-start:22px}a{color:#1462a8}
+nav{text-align:center;margin:0 0 18px;padding-top:44px}footer{text-align:center;color:#51626f;font-size:.9rem;padding-bottom:32px}
+@media(prefers-color-scheme:dark){body{background:#0f161c;color:#e3ebf1}section{background:#18222b;border-color:#2b3b48}h2,a{color:#99C5ED}footer{color:#a9b9c5}header{background:#0D3960}}</style>
+</head>
+<body>
+<header><h1>مسلم برو</h1><p>Muslim Pro</p></header>
+<main>
+<nav><a href="privacy.html">سياسة الخصوصية</a> · <a href="#en">English</a></nav>
+<section><h2>ما هو مسلم برو؟</h2>
+<p>تطبيق أندرويد يجمع مواقيت الصلاة والأذكار والملاحظات والقوائم والمنبهات في مكان واحد. يعمل دون إنترنت، ودون إعلانات أو أدوات تتبع.</p>
+<ul><li>مواقيت الصلاة والأذان والقبلة والتقويم الهجري، محسوبة على الهاتف.</li><li>أذكار من كتاب حصن المسلم مع عدّاد، ومسبحة، وخطة لختم القرآن.</li><li>ملاحظات وقوائم مهام مع صور وتسجيلات ورسومات وتذكيرات.</li><li>منبهات ومؤقت وساعة إيقاف وساعة عالمية.</li><li>نسخ احتياطي مشفّر بكلمة سرك، في ملف أو مجلد على هاتفك أو في حسابك على Google Drive.</li></ul></section>
+<section><h2>لماذا يطلب التطبيق حساب Google؟</h2>
+<p>الربط اختياري، وغرضه الوحيد حفظ نسخة احتياطية مشفّرة من بياناتك واسترجاعها. يستخدم التطبيق صلاحية <bdi>drive.appdata</bdi>، وهي تتيح له مجلده الخاص المخفي فقط، فلا يرى ملفاتك الأخرى في Drive.</p>
+<p>التفاصيل في <a href="privacy.html">سياسة الخصوصية</a>.</p></section>
+<section><h2>التواصل</h2><p><a href="mailto:yamareen70@gmail.com"><bdi>yamareen70@gmail.com</bdi></a></p></section>
+<section id="en" lang="en" dir="ltr"><h2>Muslim Pro (مسلم برو)</h2>
+<p>An Android app that brings prayer times, adhkar, notes, lists and alarms together in one place. It works offline, with no ads and no tracking.</p>
+<ul><li>Prayer times, adhan, qibla and Hijri calendar, calculated on the phone.</li><li>Adhkar from the book Hisn al-Muslim with a counter, a tasbih, and a Quran reading plan.</li><li>Notes and to-do lists with pictures, recordings, drawings and reminders.</li><li>Alarms, timer, stopwatch and world clock.</li><li>Backups encrypted with your own password, to a file or folder on your phone or to your Google Drive.</li></ul>
+<h3>Why does the app ask for a Google account?</h3>
+<p>Linking an account is optional. Its only purpose is to save an encrypted backup of your data and to restore it. The app uses the <code>drive.appdata</code> permission, which gives it access only to its own hidden folder. It cannot see your other Drive files.</p>
+<p>Details are in the <a href="privacy.html#en">privacy policy</a>. Contact: <a href="mailto:yamareen70@gmail.com">yamareen70@gmail.com</a></p></section>
+</main>
+<footer><p>مسلم برو · Muslim Pro · <a href="index.html">الرئيسية / Home</a> · <a href="privacy.html">سياسة الخصوصية / Privacy policy</a></p></footer>
+</body>
+</html>
